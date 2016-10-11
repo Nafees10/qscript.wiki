@@ -1,5 +1,5 @@
 #Welcome to the qscript wiki!  
-This wiki guide you on how to use QScript, and the awesome misc. code & classes that come with it.  
+This wiki guide you on how to use QScript.  
 This page will guide you through building & loading the QScript library.
 ##Building QScript  
 Open a terminal, and type the following (only for Linux) one by one:  
