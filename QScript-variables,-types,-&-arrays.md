@@ -8,7 +8,7 @@ or:
 After a variable has been initialized, it can be assigned a value:  
 `new(a);`  
 `a = "Hello World!";`  
-and to use/retrieve it's value:
+and to use/retrieve it's value:  
 `new(a);`  
 `a = "Hello World!";`  
 `qwrite(a);`  
