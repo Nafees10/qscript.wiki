@@ -20,5 +20,3 @@ while loop is the only loop that QScript has, it works just like an if function,
 		`i = i + 1;`  
 	`}`  
 `}`  
-___
-With this you know how to use QScript!
