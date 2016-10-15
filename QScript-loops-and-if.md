@@ -12,14 +12,14 @@ If if receives 1, it'll execute what's in the following curly brackets, otherwis
 ___
 ##loop  
 In QScript, any code-block (block is code that is inside `{` & `}`) that follows the keyword `loop` is executed till the function `break()` is called. Below, I'm using a loop to write numbers 0-99 on the terminal/console:  
-`main{`
-	`new(i);`
-	`i = 0;`
-	`loop{`
-		`if (i>=100){`
-			`break();//As soon as this is called, the interpreter jumps out of the loop`
-		`}`
-		`qwrite(string(i),"\n");`
-		`i = i + 1;`
-	`}`
-`}`
+`main{`  
+	`new(i);`  
+	`i = 0;`  
+	`loop{`  
+		`if (i>=100){`  
+			`break();//As soon as this is called, the interpreter jumps out of the loop`  
+		`}`  
+		`qwrite(string(i),"\n");`  
+		`i = i + 1;`  
+	`}`  
+`}`  
