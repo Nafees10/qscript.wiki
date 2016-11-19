@@ -17,7 +17,7 @@ Use / for division of 2 doubles:
 ___
 ###%  
 Use % to get remainder for division of 2 doubles:  
-`qwrite(string(5/2));//gives 1`  
+`qwrite(string(5%2));//gives 1`  
 ___
 ###~  
 Use + for addition of 2 doubles:  
