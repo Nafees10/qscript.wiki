@@ -1,7 +1,5 @@
 ##Variables
 In QScript, variables have no _defined_ type, it can either be an array, a string, or a double (floating point number). Before a variable can be used, it has to be _initialized_ using the `new` function. For example, if we want these variables: `a`, `b`, and `c`:  
-`new(a, b, c);`  
-or:  
 `new(a);`  
 `new(b);`  
 `new(c);`  
