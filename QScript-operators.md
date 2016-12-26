@@ -20,8 +20,8 @@ Use % to get remainder for division of 2 doubles:
 `qwrite(string(5%2));//gives 1`  
 ___
 ###~  
-Use + for addition of 2 doubles:  
-`qwrite(string(2+2));`  
+Use ~ for concatenation of 2 strings:  
+`qwrite("Hello "~"World!");`  
 ___
 ##Comparison operators:  
 These operators are used to compare 2 values, and give the result in either 1(true) or anything-other-than-1(false). They are used like this: `value1 OPERATOR value2`  
