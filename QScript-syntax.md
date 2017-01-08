@@ -1,4 +1,4 @@
-Most of the syntax of QScript is inherited from C, but it's kinda unique.  
+Most of the syntax of QScript is inherited from C, but it's kinda different.  
 ##Functions  
 In QScript, the script is divided into different functions. There is one function, from which the execution starts. It isn't necessary that execution always starts from the function named `main`, it's up to the program that uses QScript to decide what that function should be named, but I recommend that it be named `main`. This is how you declare functions:  
 `functionName{`  
@@ -27,6 +27,7 @@ QScript (like every other lang) lets you receive arguments, and return a result 
 	`result = args[0]~args[1];`  
 `} `  
 All the arguments that a function receives are put in the `args` array, and result is expected to be in the variable `result`.  
+P.S: The variables `args` and `result` don't need to be initialized with the `new` function!
 ___
 ##Arrays  
 Same applies for arrays, the same C syntax. `arrayName[index]`.
