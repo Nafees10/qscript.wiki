@@ -7,8 +7,10 @@ No, that'll cause a syntax error. For this, we have the this slash `\`. It's not
 - `\n` - makes a newline character.  
   
 For example, if you want to write `Hello "World"!`, you will use:  
-`main{`  
-`qwrite("Hello \"World\"!");`  
-`}`  
+
+	main{
+		qwrite("Hello \"World\"!");
+	}
+
 ___
 That's it.
