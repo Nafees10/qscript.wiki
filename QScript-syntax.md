@@ -5,9 +5,11 @@ from which the execution starts. It isn't necessary that execution always starts
 from the function named `main`, it's up to the program that uses QScript to decide 
 what that function should be named, but I recommend that it be named `main`.  
 This is how you declare functions:  
+
 	functionName{
 		//function body here
 	}
+	
 A script can declare more than one function (obviously).  
 
 ___
