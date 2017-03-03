@@ -46,6 +46,3 @@ P.S: The variables `args` and `result` don't need to be initialized with the `ne
 ___
 ## Arrays  
 Same applies for arrays, the same C syntax. `arrayName[index]`.
-
-___
-With this, you now know QScript's syntax.
