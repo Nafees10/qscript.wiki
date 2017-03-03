@@ -15,8 +15,11 @@ A script can declare more than one function (obviously).
 ___
 ## Calling functions  
 In QScript, you call functions just like in every (almost) other (programming) language on the planet. Like this:   
+
 	function_to_call(argument1, argument2);
+
 You can call functions from the script too. For example:  
+
 	main{
 		functionName();
 	}
@@ -27,6 +30,7 @@ You can call functions from the script too. For example:
 ___
 ## Receiving arguments and returning result  
 QScript (like every other lang) lets you receive arguments, and return a result from a function.  
+
 	main{
 		qwrite(functionName("Hello ","World!"));
 	}
@@ -34,6 +38,7 @@ QScript (like every other lang) lets you receive arguments, and return a result 
 	functionName{
 		result = args[0]~args[1];
 	}
+
 All the arguments that a function receives are put in the `args` array, and result is expected 
 to be in the variable `result`.  
 P.S: The variables `args` and `result` don't need to be initialized with the `new` function!
